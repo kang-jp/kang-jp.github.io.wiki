@@ -2,7 +2,7 @@ Here I list things to do for this project.
 
 次の形式で書く.
 
-- []
+- [ ]
     todoのタイトル
 
         → 解決済みなら結果と方法
@@ -27,7 +27,7 @@ Here I list things to do for this project.
     環境構築があまりにめんどくさかったり,ブランチ別にwebを通してサイトが開けるなら, 入れなくていい.
 
 - [x]
-    documentsの管理の仕方をもっと管理しやすいものにする.(2022/01/26:solved)
+    documentsの管理の仕方をもっと管理しやすいものにする.
 
         → wikiに変更しました
 

@@ -3,22 +3,30 @@ Here, I list references.
 見づらくなるまで,列挙.
 最近の物ほど前にある.
 
-github wikiについて(GitHub Docs)
-https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
+- github wikiについて(GitHub Docs)
 
-.mdをgithub repo.に置いたらドキュメントとして扱えることに関する記事(Qiita)
-https://qiita.com/hkusu/items/847718366af992439b3f
+    https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
 
-.mdの記法に関する記事(Qiita)
-https://qiita.com/oreo/items/82183bfbaac69971917f
+- .mdをgithub repo.に置いたらドキュメントとして扱えることに関する記事(Qiita)
 
-GitHub上のREADMEに関するドキュメント(GitHub Docs)
-https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
+    https://qiita.com/hkusu/items/847718366af992439b3f
 
-weblio
-https://ejje.weblio.jp/
-ドキュメントを書くときに英語について調べるときに使う.
-サイト移動の時, 広告出る.
+- .mdの記法に関する記事(Qiita)
 
-hoge.github.ioで自分のサイトが持てることに関する記事(Qiita)
-https://qiita.com/MokeeeMokeee/items/4b33691b829aaf119bbf
+    https://qiita.com/oreo/items/82183bfbaac69971917f
+
+- GitHub上のREADMEに関するドキュメント(GitHub Docs)
+
+    https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
+
+- weblio
+
+    https://ejje.weblio.jp/
+
+    ドキュメントを書くときに英語について調べるときに使う.
+
+    サイト移動の時, 広告出る.
+
+- hoge.github.ioで自分のサイトが持てることに関する記事(Qiita)
+
+    https://qiita.com/MokeeeMokeee/items/4b33691b829aaf119bbf
