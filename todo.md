@@ -1,18 +1,41 @@
 Here I list things to do for this project.
 
-- [ ] 
-localでのテスト環境を構築することを検討する.
+次の形式で書く.
 
-環境構築があまりにめんどくさかったり,ブランチ別にwebを通してサイトが開けるなら, 入れなくていい.
+- []
+    todoのタイトル
+
+        → 解決済みなら結果と方法
+
+    やることの概要
+
+以下, todoのリスト.
+
+- [ ]
+    .ioをlocalでテストする方法を探す.
+
+
+- [x] 
+    wikiのlocalでテストする方法を探す.
+
+        → ありました.vscodeにpreview機能があります.
+
+        (cf.https://atmarkit.itmedia.co.jp/ait/articles/1804/20/news030.html)
+
+    localでのテスト環境を構築することを検討する.
+
+    環境構築があまりにめんどくさかったり,ブランチ別にwebを通してサイトが開けるなら, 入れなくていい.
 
 - [x]
-docを.mdたくさん置く方式から, もっと便利な形式への変更.
+    documentsの管理の仕方をもっと管理しやすいものにする.(2022/01/26:solved)
 
-例えば, github wikiとかあるらしい.
+        → wikiに変更しました
 
-GitHub Docsには"Longer documentation is best suited for wikis."ってある.
+    ドキュメントを.io本体のディレクトリに置く形式から, もっと便利な形式への変更.
 
-たぶんwikiの方がいい.
+    例えば, github wikiとかあるらしい.
 
-→ wikiに変更しました
+    GitHub Docsには"Longer documentation is best suited for wikis."ってある.
+
+    たぶんwikiの方がいい.
 
